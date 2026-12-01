@@ -119,4 +119,4 @@ Created train / test / validation splits (grouped by car model)
 - Huang, D. (2025). Predicted Used Car Price in the UK Using Linear Regression and ML Models. IAMPA, SciTePress, pp. 534–540. RF R² 0.87 on 3,685 Kaggle cars with a random split; different data, smaller and easier.
 - Pedregosa et al. (2011). Scikit-learn: Machine Learning in Python. JMLR 12. All models, pipelines and CV.
 
-AI use: AI use: AI helped debug code, review notebooks and draft slide text. All numbers come from our notebooks and were checked by us. 
+AI use: We used Claude to help debug code, review notebooks, and draft slide text. All numbers come from our notebooks and were checked by us. 

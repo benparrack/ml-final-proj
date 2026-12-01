@@ -109,3 +109,11 @@ Created train / test / validation splits (grouped by car model)
 - [x] Interpreted and visualised results (residuals, predicted vs actual, feature importance)
 - [x] Noted limitations and future improvements
 - [x] Compared results to previous work / research / state-of-the-art
+
+Dataset: Huang, J., Chen, B., Luo, L., Yue, S., Ounis, I. (2022). DVM-CAR: A large-scale automotive dataset for visual marketing research and applications. IEEE Big Data 2022. Data: figshare, v2. Large and well documented, but UK-only asking prices from one scrape.
+Jia et al. (2026). VT-Bench, ICML. Images added almost nothing over strong tabular boosting, which supports our tabular-only choice. Recommended reading.
+Du et al. (2024). TIP: Tabular-Image Pre-training, ECCV. Uses DVM-CAR as a benchmark, but for car-model classification, not price.
+Abu Ghareebaih, Y. (2025). Car Price Prediction Using ML: Analyzing the DVM-CAR Dataset. MS thesis, ETSU. Same data and a price target; full results not openly available, so we can't compare numbers.
+Huang, D. (2025). Predicted Used Car Price in the UK Using Linear Regression and ML Models. IAMPA, SciTePress, pp. 534–540. RF R² 0.87 on 3,685 Kaggle cars with a random split; different data, smaller and easier.
+Pedregosa et al. (2011). Scikit-learn: Machine Learning in Python. JMLR 12. All models, pipelines and CV.
+AI use: Claude (Anthropic) helped debug code (SVR runtime), review notebooks and draft slide text. All numbers come from our notebooks and were checked by us.

@@ -15,3 +15,7 @@ venv/
 
 # Downloaded datasets (fetched by the notebooks)
 data/
+
+# Jupyter / Anaconda clutter
+.virtual_documents/
+anaconda_projects/
